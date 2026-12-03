@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONESH | Future Web Developer</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Fira Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-mono-code {
+            font-family: 'Fira Code', monospace;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-card:hover {
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500 selection:text-slate-950">
+
+    <!-- Navigation Header -->
+    <header class="fixed w-full top-0 z-50 bg-slate-950/85 backdrop-blur-lg border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center space-x-2 text-2xl sm:text-3xl font-black tracking-wider">
+                    <span class="text-sky-400 font-mono-code text-xl sm:text-2xl">&lt;/&gt;</span>
+                    <span class="gradient-text">MONESH</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-300">
+                    <a href="#home" class="hover:text-sky-400 transition duration-200">Home</a>
+                    <a href="#about" class="hover:text-sky-400 transition duration-200">About</a>
+                    <a href="#skills" class="hover:text-sky-400 transition duration-200">Skills &amp; Projects</a>
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-sky-500/10 text-sky-400 border border-sky-500/30 hover:bg-sky-500 hover:text-slate-950 transition duration-200">Contact</a>
+                </nav>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-300 hover:bg-slate-800 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2">
+            <a href="#home" class="block px-4 py-2.5 rounded-xl text-base font-medium hover:bg-slate-800 hover:text-sky-400">Home</a>
+            <a href="#about" class="block px-4 py-2.5 rounded-xl text-base font-medium hover:bg-slate-800 hover:text-sky-400">About</a>
+            <a href="#skills" class="block px-4 py-2.5 rounded-xl text-base font-medium hover:bg-slate-800 hover:text-sky-400">Skills &amp; Projects</a>
+            <a href="#contact" class="block px-4 py-2.5 rounded-xl text-base font-medium text-sky-400 bg-sky-500/10">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-28 pb-16 md:pt-36 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            
+            <!-- Left Content: Name & Large Prominent Tagline -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-400 text-xs sm:text-sm font-mono-code">
+                    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                    <span>Welcome to my developer portfolio</span>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white">
+                    MONESH
+                </h1>
+
+                <!-- Large, Bold, Prominent Tagline -->
+                <div class="pt-1">
+                    <p class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight gradient-text uppercase">
+                        I AM A FUTURE WEB DEVELOPER
+                    </p>
+                </div>
+
+                <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Passionate about crafting clean, responsive, and modern web experiences from scratch. Turning creative ideas into interactive reality through code.
+                </p>
+
+                <!-- Call to Action Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-3">
+                    <a href="#skills" class="px-7 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-base transition shadow-lg shadow-sky-500/25 text-center">
+                        Explore My Work <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#contact" class="px-7 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-base transition border border-slate-700 text-center">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Content: Laptop Filled with Colorful Programming Code -->
+            <div class="lg:col-span-5 relative group">
+                <!-- Glowing Backdrop -->
+                <div class="absolute -inset-1.5 bg-gradient-to-r from-sky-500 via-indigo-500 to-purple-500 rounded-2xl blur opacity-35 group-hover:opacity-60 transition duration-500"></div>
+                
+                <div class="relative bg-slate-900 rounded-2xl p-3 border border-slate-800 shadow-2xl">
+                    <!-- Top Browser/Editor Window Dots -->
+                    <div class="flex items-center justify-between pb-2.5 px-1 border-b border-slate-800 mb-2.5">
+                        <div class="flex space-x-1.5">
+                            <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                        </div>
+                        <span class="text-xs font-mono-code text-slate-400">monesh-portfolio.html</span>
+                    </div>
+
+                    <!-- Laptop Coding Image -->
+                    <div class="overflow-hidden rounded-xl">
+                        <img 
+                            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80" 
+                            onerror="this.src='https://placehold.co/800x600/0f172a/38bdf8?text=MONESH+%7C+Coding+Laptop'" 
+                            alt="Laptop screen filled with colorful programming code" 
+                            class="w-full h-auto object-cover aspect-[4/3] group-hover:scale-105 transition duration-500"
+                        >
+                    </div>
+
+                    <!-- Code Status Bar -->
+                    <div class="mt-2.5 px-2 py-1.5 rounded-lg bg-slate-950/90 flex items-center justify-between text-xs font-mono-code text-slate-400">
+                        <span class="text-sky-400"><i class="fas fa-code mr-1.5"></i>HTML / CSS / JS</span>
+                        <span class="text-emerald-400 flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-400 mr-1.5"></span>Ready to Build</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-slate-900/40 border-y border-slate-800/80 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+            <span class="text-sky-400 font-mono-code text-sm uppercase tracking-widest">01. About Me</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+                Driven by Curiosity &amp; Code
+            </h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-sky-400 to-indigo-500 mx-auto rounded-full"></div>
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                Hello! I'm <strong class="text-white">Monesh</strong>, an enthusiastic learner and aspiring web developer dedicated to mastering modern web technologies. I love exploring how websites work under the hood and building sleek, responsive layouts that look great on every screen size.
+            </p>
+            <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+                Every day, I sharpen my problem-solving skills and write cleaner code—taking one step closer to becoming a full-fledged professional web developer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills & Projects Showcase Section -->
+    <section id="skills" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center space-y-4 mb-14">
+            <span class="text-sky-400 font-mono-code text-sm uppercase tracking-widest">02. Capabilities &amp; Work</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+                Skills &amp; Projects Showcase
+            </h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-sky-400 to-indigo-500 mx-auto rounded-full"></div>
+        </div>
+
+        <!-- Core Skills Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+            <!-- HTML5 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-orange-500/50 transition glow-card">
+                <div class="w-12 h-12 rounded-xl bg-orange-500/10 text-orange-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">HTML5</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                    Writing clean, semantic markup for accessible and well-structured web pages.
+                </p>
+                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                    <div class="bg-orange-400 h-full rounded-full" style="width: 95%"></div>
+                </div>
+            </div>
+
+            <!-- CSS3 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-sky-500/50 transition glow-card">
+                <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">CSS3</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                    Styling modern interfaces with Flexbox, Grid, Tailwind CSS, and smooth transitions.
+                </p>
+                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                    <div class="bg-sky-400 h-full rounded-full" style="width: 90%"></div>
+                </div>
+            </div>
+
+            <!-- Responsive Web Design -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/50 transition glow-card">
+                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Responsive Design</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                    Ensuring seamless mobile-first layouts across smartphones, tablets, and desktops.
+                </p>
+                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                    <div class="bg-indigo-400 h-full rounded-full" style="width: 92%"></div>
+                </div>
+            </div>
+
+            <!-- Front-End Development -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 hover:border-purple-500/50 transition glow-card">
+                <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fab fa-js"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white mb-2">Front-End Dev</h3>
+                <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                    Adding dynamic interactivity, DOM manipulation, and clean user experiences with JS.
+                </p>
+                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                    <div class="bg-purple-400 h-full rounded-full" style="width: 85%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Projects Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Project 1 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-sky-500/40 transition glow-card">
+                <div>
+                    <div class="flex items-center justify-between text-sky-400 mb-4">
+                        <i class="far fa-folder-open text-3xl"></i>
+                        <span class="text-xs font-mono-code px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20">Featured</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Personal Developer Portfolio</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        A sleek, dark-mode personal portfolio built from the ground up to showcase my journey as a future web developer, hosted live on GitHub Pages.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 text-xs font-mono-code text-slate-300">
+                    <span class="px-2.5 py-1 rounded-md bg-slate-800">HTML5</span>
+                    <span class="px-2.5 py-1 rounded-md bg-slate-800">Tailwind CSS</span>
+                    <span class="px-2.5 py-1 rounded-md bg-slate-800">JavaScript</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between hover:border-indigo-500/40 transition glow-card">
+                <div>
+                    <div class="flex items-center justify-between text-indigo-400 mb-4">
+                        <i class="fas fa-laptop-code text-3xl"></i>
+                        <span class="text-xs font-mono-code px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20">UI Concept</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Responsive Landing Page</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        A modern, mobile-friendly product landing page featuring smooth scrolling, interactive components, and adaptive grid layouts.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 text-xs font-mono-code text-slate-300">
+                    <span class="px-2.5 py-1 rounded-md bg-slate-800">HTML5</span>
+                    <span class="px-2.5 py-1 rounded-md bg-slate-800">CSS3 Grid</span>
+                    <span class="px-2.5 py-1 rounded-md bg-slate-800">Responsive UI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-slate-900/40 border-t border-slate-800 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center space-y-4 mb-10">
+                <span class="text-sky-400 font-mono-code text-sm uppercase tracking-widest">03. What's Next?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+                    Get In Touch
+                </h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-sky-400 to-indigo-500 mx-auto rounded-full"></div>
+                <p class="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">
+                    Have a question, project idea, or just want to say hi? Send me a message below and I'll get back to you soon!
+                </p>
+            </div>
+
+            <form id="contact-form" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-slate-300 mb-2">Your Name</label>
+                        <input type="text" id="name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 transition">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 transition">
+                    </div>
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-slate-300 mb-2">Message</label>
+                    <textarea id="message" rows="4" required placeholder="Write your message here..." class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 transition"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-slate-950 font-bold text-base transition shadow-lg shadow-sky-500/25">
+                    Send Message <i class="fas fa-paper-plane ml-2"></i>
+                </button>
+            </form>
+
+            <!-- Custom Notification Banner -->
+            <div id="toast-box" class="hidden mt-6 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-center text-sm font-medium">
+                <i class="fas fa-check-circle mr-2"></i> Thank you! Your message has been sent to Monesh.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800/80 text-center text-slate-500 text-sm px-4">
+        <div class="flex justify-center space-x-6 mb-4 text-slate-400 text-lg">
+            <a href="#home" aria-label="GitHub" class="hover:text-sky-400 transition"><i class="fab fa-github"></i></a>
+            <a href="#home" aria-label="LinkedIn" class="hover:text-sky-400 transition"><i class="fab fa-linkedin"></i></a>
+            <a href="#contact" aria-label="Email" class="hover:text-sky-400 transition"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p class="font-mono-code text-xs sm:text-sm">
+            Designed &amp; Built by <span class="text-slate-300 font-semibold">MONESH</span> &copy; 2026
+        </p>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact Form Submission Feedback
+        const contactForm = document.getElementById('contact-form');
+        const toastBox = document.getElementById('toast-box');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            toastBox.classList.remove('hidden');
+            contactForm.reset();
+            setTimeout(() => {
+                toastBox.classList.add('hidden');
+            }, 4000);
+        });
+    </script>
+</body>
+</html>
